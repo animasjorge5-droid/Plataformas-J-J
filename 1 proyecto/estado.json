@@ -1,11 +1,11 @@
 {
     "netflix": true,
-    "spotify": true,
-    "disney": true,
-    "prime": true,
+    "spotify": false,
+    "disney": false,
+    "prime": false,
     "max": true,
     "paramount": false,
     "crunchyroll": true,
     "appletv": true,
-    "vix": true
+    "vix": false
 }
